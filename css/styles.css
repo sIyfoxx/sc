@@ -172,6 +172,26 @@ h1 {
   line-height: 1.45;
 }
 
+.stack-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stack-pills li {
+  padding: 0.35rem 0.75rem;
+  color: var(--teal);
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+}
+
 .hero-mark {
   margin: 0;
   background: var(--paper-raised);
@@ -196,21 +216,58 @@ h1 {
   border-top: 1px solid var(--line);
 }
 
-.section-index {
-  margin: 0 0 0.35rem;
-  color: var(--copper);
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
-}
-
 h2 {
   margin: 0 0 1rem;
   font-size: clamp(1.8rem, 3vw, 2.4rem);
 }
 
+.section-lead {
+  max-width: 40rem;
+  margin: -0.35rem 0 1rem;
+  color: var(--muted);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(250px, 0.75fr);
+  gap: 1.25rem 1.75rem;
+  align-items: start;
+}
+
+.kernel-card {
+  padding: 1.15rem 1.2rem 0.35rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.kernel-card h2 {
+  margin-bottom: 0.35rem;
+}
+
+.kernel-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kernel-list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.kernel-list h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.05rem;
+}
+
+.kernel-list p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .about-text {
-  max-width: 46rem;
   margin: 0;
 }
 
@@ -329,6 +386,7 @@ address {
   }
 
   .hero,
+  .split,
   .skill-grid,
   .contact-list {
     grid-template-columns: 1fr;
