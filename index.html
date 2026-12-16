@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Денис — сайт-визитка</title>
+  <meta name="description" content="Сайт-визитка Дениса: учебный профиль, навыки вёрстки и контакты.">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">К содержанию</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home">Денис</a>
+    <nav class="site-nav" aria-label="Разделы страницы">
+      <ul>
+        <li><a href="#home">Главное</a></li>
+        <li><a href="#about">О себе</a></li>
+        <li><a href="#skills">Навыки</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="home" aria-labelledby="home-title">
+      <div>
+        <p class="kicker">Учебный профиль · веб</p>
+        <h1 id="home-title">Денис</h1>
+        <p class="lead">Учусь делать ясные одностраничные сайты: сначала структура и текст, затем сетка, которая держится и на телефоне.</p>
+      </div>
+      <figure class="hero-mark">
+        <img src="images/mark.svg" width="640" height="480" alt="Иллюстрация визитки: карточка с текстовыми строками, цветная полоса и круглый знак на бумажном фоне">
+        <figcaption>Графический знак визитки — без фотографии, только разметка и цвет.</figcaption>
+      </figure>
+    </section>
+
+    <section class="panel" id="about" aria-labelledby="about-title">
+      <p class="section-index">01</p>
+      <h2 id="about-title">О себе</h2>
+      <div class="about-text">
+        <p>Я учусь собирать страницы так, чтобы человек сразу понимал, куда нажать и где читать.</p>
+        <p>Интересно разбирать макет на части: шапка, меню, основной текст и подвал — и называть их в разметке своими именами.</p>
+        <p>На учебных работах проверяю узкий экран: меню должно оставаться на виду, а блоки — вставать в одну колонку.</p>
+        <p>Отдельно смотрю на ссылки и картинки: адрес должен открываться, а у изображения должна быть понятная подпись.</p>
+        <p>Эта визитка собрана тем же способом: коротко о себе, перечень навыков и рабочие контакты.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="skills" aria-labelledby="skills-title">
+      <p class="section-index">02</p>
+      <h2 id="skills-title">Навыки</h2>
+      <ul class="skill-grid">
+        <li>
+          <h3>Семантический HTML</h3>
+          <p>Шапка, навигация, основной блок, разделы и подвал стоят на своих элементах.</p>
+        </li>
+        <li>
+          <h3>CSS-сетки</h3>
+          <p>Колонки на широком экране и одна колонка там, где места мало.</p>
+        </li>
+        <li>
+          <h3>Адаптивная компоновка</h3>
+          <p>Меню на телефоне не прячется: пункты остаются кнопками на виду.</p>
+        </li>
+        <li>
+          <h3>GitHub Pages</h3>
+          <p>Статический сайт живёт в репозитории и открывается по постоянной ссылке.</p>
+        </li>
+        <li>
+          <h3>Понятные ссылки</h3>
+          <p>Почта, профиль и мессенджер ведут на реальные адреса, а не на заглушки.</p>
+        </li>
+        <li>
+          <h3>Текст и контраст</h3>
+          <p>Короткие формулировки и тёмный текст на светлой бумаге, без мелкого серого.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" id="contacts" aria-labelledby="contacts-title">
+      <p class="section-index">03</p>
+      <h2 id="contacts-title">Контакты</h2>
+      <address>
+        <ul class="contact-list">
+          <li>
+            <a href="mailto:karimovdenis2007@gmail.com">
+              <span class="contact-label">Почта</span>
+              <span class="contact-value">karimovdenis2007@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/REPLACE_ME" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/REPLACE_ME</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/REPLACE_ME" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">Telegram</span>
+              <span class="contact-value">t.me/REPLACE_ME</span>
+            </a>
+          </li>
+        </ul>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Денис · одностраничная визитка на HTML и CSS. Тексты и картинка лежат в репозитории, база данных не используется.</p>
+  </footer>
+</body>
+</html>
